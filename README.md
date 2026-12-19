@@ -1,30 +1,34 @@
 # LORA-COMMUNICATION-SOS-SYSTEM## Technology Readiness Level (TRL)
 
-**Current TRL: TRL 2 – Technology Concept Formulated**
+## Technology Readiness Level (TRL)
 
-RESCUE LoRa is currently assessed at TRL 2 based on the development of its technology concept and proposed system architecture.
+### Current Technology Readiness Level: TRL 3 – Experimental Proof of Concept
 
-The project proposes an ESP32-based emergency communication system that uses LoRa wireless communication and GPS positioning to transmit SOS alerts in areas where cellular connectivity may be unavailable.
+The RESCUE LoRa project has reached Technology Readiness Level 3 through the experimental demonstration of its core emergency communication concept.
 
-### Development Progress
+The system uses ESP32 microcontrollers and LoRa wireless communication to transmit emergency SOS messages from a sender unit to a receiver unit.
 
-- Emergency communication concept formulated.
-- Sender and receiver architecture designed.
-- ESP32-based hardware platform identified.
-- LoRa wireless communication approach selected.
-- GPS-based location reporting planned.
-- OLED-based emergency alert display planned.
-- Initial sender and receiver firmware prepared.
+### Demonstrated Features
 
-### Requirements for the Next TRL
+- ESP32-based sender and receiver communication.
+- Wireless SOS message transmission using LoRa.
+- Emergency alert reception at the receiver unit.
+- GPS-based geographical location reporting.
+- Receiver-side emergency message display.
 
-To progress towards TRL 3, the team needs to:
+### Proof of Concept
 
-1. Complete the sender and receiver hardware.
-2. Verify the actual circuit connections.
-3. Compile and upload the firmware.
-4. Demonstrate successful SOS transmission and reception.
-5. Verify GPS coordinate reception.
-6. Record experimental results and photographs.
+The working prototype was demonstrated as part of the Fusion Hackathon conducted at KPR Institute of Engineering and Technology.
 
-**Note:** The communication range, GPS accuracy and battery performance must be measured experimentally before reporting them as achieved results.
+Evidence of the demonstration, including photographs, videos and serial monitor outputs, is maintained in the project repository.
+
+### Future Development
+
+- Improve communication reliability.
+- Measure actual communication range.
+- Improve GPS accuracy and location reporting.
+- Integrate a rechargeable battery system.
+- Develop a compact portable enclosure.
+- Conduct further testing in relevant environments.
+
+**TRL 3 achievement is based on experimental evidence of the core system functionality.**
