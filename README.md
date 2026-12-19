@@ -25,6 +25,33 @@ Evidence of the demonstration, including photographs, videos and serial monitor 
 ### Future Development
 
 - Improve communication reliability.
+- ## Testing and Results
+
+The RESCUE LoRa prototype was developed to demonstrate wireless emergency communication using ESP32 and LoRa technology.
+
+### Testing Activities
+
+- Sender and receiver hardware setup.
+- LoRa wireless communication testing.
+- SOS button activation testing.
+- Emergency message reception testing.
+- GPS coordinate acquisition and transmission testing.
+- Receiver display verification.
+
+### Experimental Evidence
+
+Photographs and other available demonstration evidence are included in the `Results` directory.
+
+### Project Outcome
+
+The prototype demonstrates the feasibility of using LoRa-based wireless communication for emergency alerts in locations where conventional cellular connectivity may be unavailable.
+
+Further testing is required to evaluate communication range, reliability, GPS accuracy and battery performance.
+- ## Conclusion
+
+RESCUE LoRa presents a GPS-based emergency communication concept using ESP32 microcontrollers and LoRa wireless technology. The project aims to provide an alternative method for sending SOS alerts and geographical information in areas with limited cellular connectivity.
+
+The developed prototype provides a foundation for further improvements in emergency communication reliability, portability and practical deployment.
 - Measure actual communication range.
 - Improve GPS accuracy and location reporting.
 - Integrate a rechargeable battery system.
